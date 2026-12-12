@@ -1,0 +1,4 @@
+# The design and off-target code uses the standard library only.
+# These are for the optional notebook examples and the test runner.
+pandas>=1.5
+pytest>=7

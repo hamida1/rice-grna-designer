@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Reference genomes and other large data - never commit these
+*.fa
+*.fasta
+*.fa.gz
+*.fasta.gz
+*.2bit
+*.ebwt
+*.bt2
+!examples/*.fa
+
+# Results
+guides*.csv
+*.tsv
+offtargets*.csv
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
